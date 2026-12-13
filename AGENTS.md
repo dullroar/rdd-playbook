@@ -1,21 +1,13 @@
 # Agent contract
 
-This repository is `repo-template`. It is the template for all new repositories.
-Create a new repository from it. Do not build products in it.
+This repository is `rdd-playbook`. It holds a playbook for regulation-driven development (RDD) in regulated lending: a white paper, a method guide, a brief for a lead agent and templates. The documents are the product. There is no application code.
 
-<!-- TEMPLATE-ONLY START: delete this section in every repository created from this template. -->
-## Template-only rules
+## Project rules
 
-- This repository defines the standard layout, rules and scripts. Other repositories copy them.
-- Keep it generic. Do not add project names, personal paths, hosts or user names.
-- The files `scripts/hello-listing.sh`, `scripts/hello-listing.ps1` and `memory/example-memory.md` are examples. Delete them in new repositories.
-- After you create a new repository from the template:
-  1. Replace the first paragraph of this file with one or two sentences about the new project.
-  2. Delete this section.
-  3. Delete the `Dockerfile` if the project is only for Windows. Add Windows Sandbox instructions to `docs/` instead.
-  4. Update `README.md` and `LICENSE`.
-  5. Run `python3 scripts/build_indexes.py`.
-<!-- TEMPLATE-ONLY END -->
+- Label each claim about the method as proven (with a link to the evidence) or as a hypothesis. Do not present a hypothesis as a result.
+- Do not quote a regulation from memory. A citation that no one has checked against a pinned source carries the words "not pinned".
+- Nothing here is legal advice. Keep that statement where a reader meets a legal reading.
+- The reader documents in `playbook/` are for business analysts, examiners, compliance staff and sponsors. Keep technical detail in the method guide, the brief and the templates.
 
 ## Standing rules
 

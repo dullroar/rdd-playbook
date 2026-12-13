@@ -1,0 +1,33 @@
+# Authority record: one record for each pinned source.
+# Copy this file into the archive of the project and fill one record per source.
+# Use strings for dates (YYYY-MM-DD). Use exact decimal strings for numbers.
+# Never fill a value from memory. Use "unknown" and an issue ID instead.
+
+source_id: "{stable ID, for example reg-z-1026-35-2026-10-07}"
+title: "{official title of the section, part or document}"
+citation: "{citation down to the section or paragraph}"
+issuer: "{agency, legislature or contract party}"
+authority_class: "{law | official_interpretation | guidance | agency_procedure | contract | institution_policy | demonstration_value | unresolved}"
+binding_on_lender_because: "{for example, regulation; condition of the guarantee; term of the seller agreement; institution choice}"
+url: "{the address the bytes came from}"
+retrieved_on: "{YYYY-MM-DD}"
+legal_dates:
+  issued_on: "{YYYY-MM-DD or unknown}"
+  effective_from: "{YYYY-MM-DD or unknown}"
+  effective_until: "{YYYY-MM-DD, open, or unknown}"
+  date_selector: "{which loan date selects this version, for example rate-set date, application date, consummation date}"
+raw:
+  format: "{xml | html | pdf | csv | other}"
+  path: "{path in the archive}"
+  sha256: "{hash of the raw bytes}"
+extracted_text:   # needed only when quotes cannot be checked against the raw format, for example a PDF
+  extractor: "{tool name and exact version}"
+  path: "{path in the archive}"
+  sha256: "{hash of the extracted text}"
+reuse:
+  redistribution: "{allowed | not allowed | unknown}"
+  rights_decision: "{who decided, when, and why}"
+aliases: ["{other IDs or paths that hold the same bytes}"]
+supersedes: "{source_id of the earlier version, or none}"
+superseded_by: "{source_id of the later version, or none}"
+not_confirmed: "{what could not be fetched or checked, and why, or none}"
