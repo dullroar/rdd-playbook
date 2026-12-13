@@ -1,0 +1,3 @@
+issue_id,domain,repository,source_link,status,first_action,decision_id,setting_keys,reading,authority_or_decision,regression_test,remaining_gap
+EXAMPLE-001,hpml,example-review,https://example.invalid/issues/hpml#copy-date,open,Proof,,,"An appraisal copy is due by delivery, not mailing",pinned source ID,test ID,none
+EXAMPLE-002,ybs,example-review,https://example.invalid/issues/ybs#income,deferred,Decision,D06,ybs.measurement,"Which year of income measures a small farmer",decision record D06,test ID,"normal-income question open for counsel"

@@ -1,6 +1,6 @@
 # Documents
 
-This folder holds documents for humans: design notes, references and guides.
+This folder holds documents about the repository tools. The playbook itself is in [playbook/](../playbook/README.md).
 Edit this index by hand. Add one line each time you add a file.
 
 | File | What it is for |
