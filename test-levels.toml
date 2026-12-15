@@ -1,0 +1,20 @@
+# Test levels of this repository. Read by the Ralph runner (lib/levels.py).
+# Only the full level is declared: the suite is short, so the step gates stay as they are.
+schema_version = 1
+
+[levels.full]
+commands = [
+  "python3 scripts/secret_guard.py --tracked",
+  "controls_bin=$(python3 -c 'from scripts.check_context import pinned, ensure_environment; print(ensure_environment(*pinned()).parent)') && PATH=\"$controls_bin:$PATH\" python3 -m deterministic_controls check --root . --profile ci --format json",
+  "python3 scripts/plan_preflight.py --all",
+  "controls_bin=$(python3 -c 'from scripts.check_context import pinned, ensure_environment; print(ensure_environment(*pinned()).parent)') && PATH=\"$controls_bin:$PATH\" python3 -c 'import deterministic_controls'",
+  "python3 -m unittest discover -v -s tests",
+]
+# Three times the median of the audit (10.6 s) is under the floor of 10 minutes.
+timeout_minutes = 10
+ids = "unittest-verbose"
+ci_workflow = ".github/workflows/context.yml"
+# This command needs BASE_SHA and HEAD_SHA of a pull request. It runs only in hosted CI.
+ci_only = [
+  "python3 scripts/secret_guard.py --range \"$BASE_SHA..$HEAD_SHA\"",
+]
