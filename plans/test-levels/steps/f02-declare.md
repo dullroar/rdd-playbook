@@ -1,6 +1,6 @@
 ---
 id: f02-declare
-status: pending
+status: done
 depends_on: [f01-audit]
 touches:
   - test-levels.toml
@@ -11,9 +11,9 @@ touches:
 lane: none
 requirements: [R2]
 gate: test -s test-levels.toml && python3 tests/test_levels_parity.py && ! grep -q 'levels.regression' test-levels.toml && grep -q '^validator: ok$' plans/test-levels/records/declare.md && grep -q '^full-level: passed$' plans/test-levels/records/declare.md && (grep -q '^ids-equal-to-audit: yes$' plans/test-levels/records/declare.md || (grep -q '^ids: none$' plans/test-levels/records/declare.md && grep -q '^ids-reason: .' plans/test-levels/records/declare.md)) && grep -q '^verdict: fresh$' plans/test-levels/records/declare.md && grep -Eq '^runner-commit: [0-9a-f]{40}$' plans/test-levels/records/declare.md && (test ! -f scripts/build_indexes.py || python3 scripts/build_indexes.py --check) && python3 scripts/plan_preflight.py plans/test-levels && (test ! -f scripts/check_context.py || python3 scripts/check_context.py) && git diff --check
-claimed_by: ""
-claimed_at: ""
-evidence: ""
+claimed_by: claude cli-default
+claimed_at: "2026-12-15T16:48:43Z"
+evidence: gate passed 2026-12-15 at tree dae16e93db74 (driver-verified)
 ---
 
 # Declare the full level and check the head
@@ -50,4 +50,13 @@ If you cannot finish, write "Resume notes" below. Keep the status `in_progress`.
 
 ## Resume notes
 
-(none)
+Revision of the declaration: `92e5dbc`. Commands that I ran (all in this worktree):
+
+- `python3 tests/test_levels_parity.py`: 8 tests, OK.
+- `python3 -I <runner>/lib/levels.py validate test-levels.toml`: `levels: ok`.
+- `python3 -I <runner>/lib/checkpoint.py check . test-levels <scratch>/rt/test-levels 92e5dbc --level full`: `CHECK PASSED`. Times: secret guard 0.2 s, controls 0.2 s, preflight 0.0 s, import 0.0 s, suite 10.3 s, total 10.7 s.
+- `python3 -I <runner>/lib/suite_ids.py compare <audit IDs> <check IDs>`: exit 0, 99 before, 107 after (8 new parity tests).
+- `python3 -I <runner>/lib/evidence.py status . test-levels <scratch>/rt/test-levels`: `verdict fresh`.
+- The gate (one run, before the final commit): exit 0. Parity test OK, preflight 0 errors, `check_context.py` all ok.
+
+Skipped: hosted CI on the exact head (needs a PR; no push allowed here). Risk: hosted run differs from local. Next check: `gh pr checks <PR>` after the PR. The `ci_only` range guard did not run here for the same reason.
