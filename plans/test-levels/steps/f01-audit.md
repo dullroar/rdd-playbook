@@ -1,6 +1,6 @@
 ---
 id: f01-audit
-status: pending
+status: done
 depends_on: []
 touches:
   - plans/test-levels/records/audit.md
@@ -11,7 +11,7 @@ requirements: [R1]
 gate: test -s plans/test-levels/records/audit.md && grep -Eq '^base-commit: [0-9a-f]{40}$' plans/test-levels/records/audit.md && grep -q '^ci-command: ' plans/test-levels/records/audit.md && grep -Eq '^run-3-seconds: [0-9.]+$' plans/test-levels/records/audit.md && (grep -q '^result: pass$' plans/test-levels/records/audit.md || grep -q '^report-split: yes$' plans/test-levels/records/audit.md) && (test ! -f scripts/build_indexes.py || python3 scripts/build_indexes.py --check) && python3 scripts/plan_preflight.py plans/test-levels && (test ! -f scripts/check_context.py || python3 scripts/check_context.py) && git diff --check
 claimed_by: ""
 claimed_at: ""
-evidence: ""
+evidence: "2026-12-15: audit pass (99 ids, equal, median 10.6s) at base 73243b0; gate command run, see Resume notes"
 ---
 
 # Audit the base state and the test IDs
@@ -45,4 +45,5 @@ If you cannot finish, write "Resume notes" below. Keep the status `in_progress`.
 
 ## Resume notes
 
-(none)
+- Audit ran on base `73243b0` (after the index rebuild commit). Command: `python3 -m unittest discover -v -s tests`. Result: pass, 99 IDs, equal in 3 runs, median 10.6 s.
+- First try with the CI command without `-v`: `result: fail (ids not read)`, as the step predicts. Skipped: none besides the PR-only range guard (needs PR SHAs).
