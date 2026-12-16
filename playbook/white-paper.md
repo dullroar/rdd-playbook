@@ -40,13 +40,15 @@ A vendor that receives this material can arrive prepared. The first meeting can 
 
 ## What we built
 
-We built three public demonstrations for a fictional Farm Credit lender, "Demonstration Farm Credit, ACA", with fictional data only.
+This playbook and its companion repositories grew out of two LinkedIn articles—[*Why I Have Learned to Love "The Regs"*](https://www.linkedin.com/pulse/why-i-have-learned-love-regs-jim-lehmer-t6qhc/) and [*Getting Specs From "The Regs"*](https://www.linkedin.com/pulse/getting-specs-from-regs-jim-lehmer-lenjc/)—and the [initial 225-item requirements Gist](https://gist.github.com/dullroar/52eb08c42e9eead4e39e08e4fe37d2dd).
+
+We built three public demonstrations for one fictional Farm Credit lender, **Demonstration Farm Credit, ACA**, with fictional data only:
 
 | Demonstration | What it does | Evidence |
 | --- | --- | --- |
-| [compliance_poc](https://github.com/dullroar/compliance_poc) | Reviews one loan file against 18 regulatory domains and a separate policy auditor. Code decides each result. A model may write a short explanation for an examiner or a loan officer. | 387 traced requirements: 340 with quotes checked against pinned text, 9 institution policy, 38 made up for the demonstration ([traceability](https://github.com/dullroar/compliance_poc/blob/master/docs/traceability.md)). |
-| [reg-driven-los-poc](https://github.com/dullroar/reg-driven-los-poc) | A loan origination system for the same lender, from the first contact to a booked loan or a denial. Every screen action is also an API call. | 240 requirements, 213 built and 27 deferred. 214 API operations. 70 of 70 system test cases pass ([what this proves](https://github.com/dullroar/reg-driven-los-poc/blob/main/docs/what-this-proves.md)). |
-| [rdd-foundation](https://github.com/dullroar/rdd-foundation) | One set of pinned sources and one set of lender decisions for both systems. | In progress, December 2026. Not proven yet. |
+| [reg-driven-los-poc](https://github.com/dullroar/reg-driven-los-poc) *(Primary Showcase)* | A working loan origination system for the same lender, from first contact to booked loan or denial. Every screen action is also an API call. | 240 requirements (expanded from the initial 225): 213 built and 27 deferred; 214 API operations; 70 of 70 system test cases pass; 7 browser-verified job aids ([what this proves](https://github.com/dullroar/reg-driven-los-poc/blob/main/docs/what-this-proves.md)). |
+| [compliance_poc](https://github.com/dullroar/compliance_poc) *(Independent Reviewer)* | Reviews a loan file independently against 18 regulatory domains and a separate cross-domain policy auditor. Code decides each result; AI only explains inside guardrails. | 387 traced requirements: 340 with quotes checked against pinned text, 9 institution policy, 38 demonstration assumptions; 150 pre-sorted kickoff questions ([traceability](https://github.com/dullroar/compliance_poc/blob/master/docs/traceability.md)). |
+| [rdd-foundation](https://github.com/dullroar/rdd-foundation) *(Shared Baseline)* | One dated library of pinned sources, 18-domain authority directory, and 25 fictional lender policy decisions (D01–D25) shared by both systems. | Verified local release bundles (1.1/1.3) and joined synthetic review runs returning all 18 domains and D01–D25 witnesses; full duty crosswalk and counsel review remain open ([coverage](https://github.com/dullroar/rdd-foundation/blob/main/docs/coverage.md)). |
 
 AI agents did most of the reading, design, coding and testing. A person set the goals, made the owner decisions and reviewed the results. The plan driver recorded the agent cost of each run. For example, one origination plan of 61 steps cost about USD 95 of agent use and about 30 hours of elapsed time. The plan that rebuilt the review on pinned sources had 76 steps and cost about USD 89 at list price. These figures do not include human time.
 

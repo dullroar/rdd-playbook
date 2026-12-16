@@ -2,7 +2,7 @@
 
 **Version 0, December 2026.** This document tells what we did, in the order we did it, and what each stage taught us. Each lesson links to its evidence in a public repository. Nothing here is legal advice.
 
-The two demonstrations are [compliance_poc](https://github.com/dullroar/compliance_poc) (the review) and [reg-driven-los-poc](https://github.com/dullroar/reg-driven-los-poc) (origination). The third repository, [rdd-foundation](https://github.com/dullroar/rdd-foundation), is in progress.
+The two demonstrations are [reg-driven-los-poc](https://github.com/dullroar/reg-driven-los-poc) (primary showcase: loan origination) and [compliance_poc](https://github.com/dullroar/compliance_poc) (independent second-line review). The third repository, [rdd-foundation](https://github.com/dullroar/rdd-foundation), supplies the shared dated sources, 18-domain directory, and lender policy decisions (D01–D25) verified in joined synthetic runs (with full duty-level crosswalk and counsel review still open).
 
 ## Timeline
 

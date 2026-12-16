@@ -44,3 +44,19 @@ These are not regulatory failures. Keep them separate.
 3. A failed policy is a "policy exception", never a "regulatory failure".
 4. A value printed in a regulation or its official interpretation is reference data. A value that the institution chose is policy.
 5. The words describe the record. They do not prove what happened outside the record.
+
+## Cross-suite label mapping (current demonstrations)
+
+The two working demonstrations were built before this nine-word vocabulary was standardized. Until a dedicated UI and report-label update harmonizes the strings across both codebases, use the mapping below when reading screens in [reg-driven-los-poc](https://github.com/dullroar/reg-driven-los-poc) alongside reports from [compliance_poc](https://github.com/dullroar/compliance_poc):
+
+| Canonical RDD word | `reg-driven-los-poc` (LOS screens) | `compliance_poc` (Reviewer reports) |
+| --- | --- | --- |
+| **Not applicable** | `Does not apply` | `Not Applicable` |
+| **Coverage not known** | `Attention` (`Not determined`) | `Potential Issue` (`Unable To Determine`) |
+| **Not yet due** | `Attention` (open legal deadline not past due) | `Unable To Determine` (with due date; convention S-2) |
+| **Evidence missing** | `Attention` (`Not determined` / missing facts) | `Potential Issue` / `Unable To Determine` (missing facts listed) |
+| **Satisfied** | `In compliance` *(covers demonstration checks performed)* | `Compliant` *(no open findings on recorded facts)* |
+| **Policy exception** | `Attention` (internal warning / policy target missed) | `Potential Issue` or `Policy Exception` (convention S-3) |
+| **Regulatory failure** | `Out of compliance` (missed legal deadline or bypassed gate) | `Non-Compliant` (`not_satisfied` regulatory rule) |
+| **Review required** | `Attention` (requires compliance/legal review) | `Review Required` / `Potential Issue` |
+| **Not run** | `Checks not run` / `Independent review is unavailable` | `no result` / missing agent flagged by Cross-Domain Policy Audit |
