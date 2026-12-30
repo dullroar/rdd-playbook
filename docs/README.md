@@ -17,7 +17,9 @@ This repository uses the layout of [repo-template](https://github.com/dullroar/r
 
 ```bash
 python3 scripts/build_indexes.py   # rebuild the generated indexes
-python3 scripts/check_context.py   # run all checks
+python3 scripts/check_context.py   # run the context checks
 ```
+
+See [Local and hosted verification](../AGENTS.md#local-and-hosted-verification) for the complete gate.
 
 Some ideas in the repository layout were taken from [Ponytail](https://github.com/DietrichGebert/ponytail) with great gratitude.

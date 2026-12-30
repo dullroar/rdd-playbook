@@ -29,4 +29,4 @@ Copy these files into a project. They are starting points. Change them when the 
 | regression_test | The test that proves the behavior. |
 | remaining_gap | What stays open after the action. |
 
-The first-action labels come from the [foundation's issue rules](https://github.com/dullroar/rdd-foundation/blob/main/plans/rdd-foundation/reference/alignment.md). The example rows use fake links.
+The first-action labels come from the [foundation's issue rules](https://github.com/dullroar/rdd-foundation/blob/main/plans/archive/rdd-foundation/reference/alignment.md). The example rows use fake links.

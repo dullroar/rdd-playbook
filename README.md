@@ -1,12 +1,17 @@
 # Regulation-Driven Development (RDD) Playbook
 
-**Regulation-Driven Development (RDD)** builds regulated systems and compliance reviews from the text of the law first—not as a late reporting bolt-on after months of "happy-path" interviews. This playbook documents the working method, templates, standardized result language, and hard-won lessons from proving RDD end-to-end.
+**Regulation-Driven Development (RDD)** starts with the text of the law.
+This playbook draws on [two demonstrations](./playbook/history-and-lessons.md)
+of loan origination and independent review. The [method guide](./playbook/method.md#5-open-hypotheses)
+identifies which parts of the proposed process remain open hypotheses.
 
 **Nothing here is legal advice.** No lawyer reviewed this playbook or the fictional demonstrations it describes.
 
 ## Why we are here
 
-Every large system migration in banking, lending, or insurance runs into the same trap: teams design the happy golden path first, push regulatory edge cases down the road, and arrive near go-live "80% complete with 80% left to go." Worse, every project pays vendors again to rediscover the same federal regulations—only for examiners to uncover the gaps after launch.
+When a team designs for routine cases first, it can miss exceptions until
+late in a migration. A new project can also pay for work that a previous
+team already did if nobody kept the sources and requirements.
 
 RDD flips the sequence. **Don't say "Regulations" anymore. Say "Requirements."** Start with pinned regulatory text and past exam findings (MRAs), turn them into executable rules and tests, and walk into project kickoff with open questions already sorted for the Institution, Counsel, and Vendor.
 
@@ -36,7 +41,9 @@ All demonstrations use fictional data for one fictional Farm Credit lender, **De
 5. **Audit early and compare independent builds:** Probe rules against the law *before* scaling—and use discrepancies between origination and independent review as a test instrument.
 6. **Bring sorted open questions to kickoff:** Route unresolved items to the Institution, Counsel, or Vendor on Day 1.
 
-The result is not a finished product. It is a set of specifications, tests, and open questions that a project team can start from—saving the institution from buying regulatory discovery all over again.
+The project team starts with specifications, tests and open questions.
+**Hypothesis.** Reusing that work can reduce the cost of discovery on the
+next project. The demonstrations did not measure those savings.
 
 ## Where to start
 
