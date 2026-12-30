@@ -72,19 +72,19 @@ The planning review ran the same small cases through both systems. It found, for
 
 Local tests in each system passed. The difference appeared only when the two systems met.
 
-**Status:** the differences are proven. The cure, a shared foundation and a joined review, is a hypothesis. **Evidence:** [the baseline assessment](https://github.com/dullroar/rdd-foundation/blob/main/plans/rdd-foundation/reference/assessment.md).
+**Status:** the differences are proven. The cure, a shared foundation and a joined review, is a hypothesis. **Evidence:** [the baseline assessment](https://github.com/dullroar/rdd-foundation/blob/main/plans/archive/rdd-foundation/reference/assessment.md).
 
 ### 7. A count needs a denominator
 
 "How many of the regulations does it cover?" has no answer without a charter: the institution, the products, the period, the jurisdiction and the duty inventory. The two systems also counted different things (15 domains in one, 18 in the other, and 17 rows in a report directory). Choose one directory of domains at the start, and keep it.
 
-**Status:** proven as a problem. **Evidence:** [the catalog alignment](https://github.com/dullroar/rdd-foundation/blob/main/plans/rdd-foundation/reference/alignment.md).
+**Status:** proven as a problem. **Evidence:** [the catalog alignment](https://github.com/dullroar/rdd-foundation/blob/main/plans/archive/rdd-foundation/reference/alignment.md).
 
 ### 8. A configuration value is not evidence
 
 A lender can choose its practices. It cannot choose whether a historical event happened. Keep the lender's choices in one dated, reviewed file. Keep the facts of each loan as evidence with its own dates.
 
-**Status:** a design rule of the foundation. It is a hypothesis until the foundation work ends. **Evidence:** [the foundation contract](https://github.com/dullroar/rdd-foundation/blob/main/plans/rdd-foundation/reference/contract.md).
+**Status:** a design rule of the foundation. It is a hypothesis until the foundation work ends. **Evidence:** [the foundation contract](https://github.com/dullroar/rdd-foundation/blob/main/plans/archive/rdd-foundation/reference/contract.md).
 
 ### 9. The agents need the text in front of them
 
